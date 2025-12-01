@@ -8,7 +8,7 @@ from weekly_agent.models import WeeklyContext
 from weekly_agent.notifier.dingtalk import send_dingtalk_text
 from weekly_agent.notifier.feishu import send_feishu_text
 from weekly_agent.tools.git import collect_git_commits
-from weekly_agent.tools.tasks import collect_tasks_stub
+from weekly_agent.tools.task_tool import collect_tasks_stub
 from weekly_agent.tools.web_search import collect_web_research_stub
 
 
