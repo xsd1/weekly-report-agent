@@ -1,0 +1,35 @@
+general:
+  # 周报统计的时间范围，first version 先用 fixed 天数，后续可改为上/本周自动推断
+  days_back: 7
+  language: "zh"
+
+llm:
+  # 使用 OpenAI 兼容接口；需要在环境变量中设置 OPENAI_API_KEY
+  provider: "openai"
+  model: "gpt-4.1-mini"
+  # 可选：自定义 base_url，兼容 DeepSeek、Moonshot 等
+  base_url: ""
+  temperature: 0.3
+
+notifications:
+  feishu:
+    enabled: false
+    webhook_url: "https://open.feishu.cn/xxx"  # 替换为真实机器人 Webhook
+  dingtalk:
+    enabled: false
+    webhook_url: "https://oapi.dingtalk.com/robot/send?access_token=xxx"
+
+sources:
+  git:
+    enabled: true
+    repo_path: "."  # first version 使用本地仓库路径做示例
+  tasks:
+    enabled: false
+    provider: "jira"
+    # 这里预留字段，后续可接 Jira/飞书多维表格等
+  web_search:
+    enabled: false
+    provider: "bing"
+    api_key_env: "BING_API_KEY"
+
+
